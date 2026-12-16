@@ -52,12 +52,12 @@ export const experiences: ExperienceItem[] = [
       en: [
         "Developed SiBisa, a fullstack inventory and monitoring app, during a 4-month internship, from UI/UX design to a working Flutter application.",
         "Tested by 6 BMKG staff members and now in use at the office.",
-        "Integrated 3 REST API methods to manage inventory data and display meteorological, climatological, and geophysical data in real time.",
+        "Performed comprehensive manual testing using structured test cases to validate application functionality, identify bugs, and verify expected system behavior.",
       ],
       id: [
         "Mengembangkan SiBisa, aplikasi inventaris dan monitoring fullstack, selama magang 4 bulan, dari perancangan UI/UX hingga aplikasi Flutter yang berfungsi.",
         "Diuji oleh 6 pegawai BMKG dan kini digunakan di kantor.",
-        "Mengintegrasikan 3 metode REST API untuk mengelola data inventaris dan menampilkan data meteorologi, klimatologi, dan geofisika secara real time.",
+        "Melaksanakan pengujian manual secara menyeluruh menggunakan test case terstruktur untuk memvalidasi fungsionalitas aplikasi, mengidentifikasi bug, dan memastikan sistem berjalan sesuai dengan hasil yang diharapkan.",
       ],
     },
     tech: ["Flutter", "Dart", "Figma", "REST API"],
