@@ -110,13 +110,13 @@ export const experiences: ExperienceItem[] = [
     },
     points: {
       en: [
-        "Worked as crew at 16 events, from festivals and competitions to corporate and community gatherings, covering stage, logistics, VIP, gate, flow, marshal, and Liaison Officer (LO) duties.",
-        "Served as crew at 7 weddings, handling guest reception, guest flow, and stopper duties.",
+        "Worked as crew at 17 events, from festivals and competitions to corporate and community gatherings, covering stage, logistics, VIP, gate, flow, marshal, and Liaison Officer (LO) duties.",
+        "Served as crew at 9 weddings, handling guest reception, guest flow, and stopper duties.",
         "Coordinated with organizers and fellow crew to keep each event on schedule.",
       ],
       id: [
-        "Menjadi kru di 16 acara, dari festival dan perlombaan hingga acara perusahaan dan kegiatan masyarakat, mencakup tugas panggung, logistik, VIP, gate, flow, marshal, dan Liaison Officer (LO).",
-        "Menjadi kru di 7 pernikahan dengan tugas penerima tamu, pengatur alur tamu (flow), dan stopper.",
+        "Menjadi kru di 17 acara, dari festival dan perlombaan hingga acara perusahaan dan kegiatan masyarakat, mencakup tugas panggung, logistik, VIP, gate, flow, marshal, dan Liaison Officer (LO).",
+        "Menjadi kru di 9 pernikahan dengan tugas penerima tamu, pengatur alur tamu (flow), dan stopper.",
         "Berkoordinasi dengan penyelenggara dan sesama kru agar setiap acara berjalan sesuai jadwal.",
       ],
     },
